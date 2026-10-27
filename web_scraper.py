@@ -8,7 +8,7 @@ from selenium.webdriver.common.keys import Keys
 from selenium.common.exceptions import NoSuchElementException, TimeoutException 
 from selenium.webdriver.chrome.options import Options # Importação para configurar opções do Chrome
 from config import (
-    URL_BASE_INSPIRE, ID_CAMPO_BUSCA, OUTPUT_SCRAPE_PREFIX, 
+    URL_BASE_CONCORRENTE, ID_CAMPO_BUSCA, OUTPUT_SCRAPE_PREFIX, 
     SELECTOR_TITULO_TENTATIVA_1, SELECTOR_TITULO_TENTATIVA_2, 
     SELECTOR_TITULO_TENTATIVA_3, XPATH_TITULO_BACKUP, 
     SELECTOR_PRECO_AVISTA, SELECTOR_PRECO_APRAZO, 
@@ -116,7 +116,7 @@ def buscar_e_extrair_tabela(navegador, codigo_busca):
     
     try:
         # 1-3. Navegar, buscar o código e ir para a página do produto
-        navegador.get(URL_BASE_INSPIRE)
+        navegador.get(URL_BASE_CONCORRENTE)
         time.sleep(1)
         campo_busca = navegador.find_element(By.ID, ID_CAMPO_BUSCA)
         campo_busca.send_keys(codigo_busca)

@@ -44,7 +44,7 @@ class MainApp(ctk.CTk):
         super().__init__()
 
         # --- Configurações da Janela ---
-        self.title("Ferramenta de Automação Excel/Web")
+        self.title("Radar de Preços · Automação de catálogo para e-commerce")
         self.geometry("800x650")
         ctk.set_appearance_mode("System")
         ctk.set_default_color_theme("blue")
