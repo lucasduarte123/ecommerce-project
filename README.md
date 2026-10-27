@@ -65,4 +65,4 @@ Use a coleta apenas em páginas públicas, respeitando os termos de uso e o `rob
 
 ---
 
-Feito por [Lucas Duarte](https://www.linkedin.com/in/lucas-duarte-59b95b6) · Analista de QA e e-commerce · Florianópolis/SC
+Feito por [Lucas Duarte](https://www.linkedin.com/in/lucas-duarte-59b95b67) · Analista de QA e e-commerce · Florianópolis/SC
